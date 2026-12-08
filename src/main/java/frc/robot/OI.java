@@ -44,6 +44,7 @@ public class OI {
     // WoolyShooterCmd(ShooterMode.LOWER_SHOOTER), "Drop Shooter");
     // new ButtonHandler(op, 7, Action.PRESSED, new
     // WoolyShooterCmd(ShooterMode.RAISE_SHOOTER), "Lift SHooter");
+
     new ButtonHandler(op, 1, Action.PRESSED, new WoolyShooterCmd(ShooterMode.TOGGLE_ARMS), "Toggle Arms"); // A
     new ButtonHandler(op, 2, Action.PRESSED, new WoolyShooterCmd(ShooterMode.TOGGLE_BALL_PICKUP), "Toggle Ball Pickup"); // B
     SmartDashboard.putData("Retract PUSHER", new WoolyShooterCmd(ShooterMode.RETRACT_PUSHER));
